@@ -1,5 +1,3 @@
 # furkrn - furkan
 
-### Don't expect fancy gifs, badges, etc here.
-### I like cats.
-### That should be enough to describe me, lol.
+#### Welcome to my nothing-fancy GitHub profile. I'm Furkan. I love cats, and they love me too. Currently dealing with Rust. 
